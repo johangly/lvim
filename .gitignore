@@ -1,0 +1,14 @@
+# Secretos y overrides locales
+.env
+.env.*
+!.env.example
+*.local.lua
+lua/plugins/local.lua
+
+# Logs y artefactos
+*.log
+.DS_Store
+doc/tags
+.tests
+debug
+.repro
