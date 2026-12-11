@@ -107,6 +107,8 @@ lvim/
 
 `<leader>` es la barra espaciadora.
 
+> Guía extendida con flujos de trabajo, Neo-tree, Harpoon, LSP, Git, IA y solución de problemas: [GUIA.md](GUIA.md).
+
 ### Navegación y ventanas
 
 | Atajo | Acción |
